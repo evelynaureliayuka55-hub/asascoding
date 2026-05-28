@@ -1,0 +1,29 @@
+1.Program menampil kan baingan Genap
+start
+input angka
+IF(Jika) angka mod 2 = 0 then
+	Output "bilangan Genap"
+Else(Lainnya)
+	Output "bilangan Ganjil"
+Endif(akhir jika)
+
+ctrl + c untk copy
+ctrl + v untuk paste
+
+1.Buatkan program menampilkan kelulusan siswa
+start
+input nilai
+IF nilai >=80 MAKA "Lulus"
+	Output "lulus"
+Else
+	Output "Tidak lulus"
+Endif
+
+2.Buatkan program persegi panjang
+start
+input Panjang,lebar
+luas<--Panjang * lebar  
+	Output luas
+End
+
+3.Buatlah Flowchart luas segitiga

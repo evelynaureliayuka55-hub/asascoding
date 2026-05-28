@@ -1,0 +1,19 @@
+1.Aplikasi Pencatatan Parkir Mobil
+
+Fitur lengkap
+ Login password
+ Tambah kendaraan (Plat + Jenis + Jam Masuk)
+ tampil daftar kendaraan lengkap
+ Edit data kendaraan
+ Hapus Kendaran 
+ Hitung total kendaraan
+ Logout
+
+Variabe:
+PAssword
+Pilihan
+Harga KEndaraan 
+Lama KEndaraan
+Total kendaraan
+
+DAta kendaraan

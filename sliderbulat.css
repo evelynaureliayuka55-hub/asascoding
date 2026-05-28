@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.slider {
+    width: 700px;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 17px;
+    background: black;
+    box-shadow: 0 15px 30px darkblue;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    transition: margin-left 0.5s ease;
+}
+
+.slide {
+    width: 33.3333%;
+    height: 100%;
+    flex-shrink: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.s1 {
+    background-color: blue;
+    color: darkblue;
+}
+
+.s2 {
+    background-color: cornflowerblue;
+    color: deepskyblue;
+}
+
+.s3 {
+    background-color: dodgerblue;
+    color: aqua;
+}
+
+input {
+    display: none;
+}
+
+.navigation {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navigation label {
+    width: 12px;
+    height: 12px;
+    background: aqua;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: 0.5;
+    transition: 0.3s;
+}
+
+.navigation label:hover {
+    opacity: 1;
+}
+
+#slide1:checked ~ .slides {
+    margin-left: 0;
+}
+
+#slide2:checked ~ .slides {
+    margin-left: -100%;
+}
+#slide3:checked ~ .slides {
+    margin-left: -200%;
+}
+
+#slide1:checked ~ .navigation label:nth-child(1)
+#slide2:checked ~ .navigation label:nth-child(2)
+#slide3:checked ~ .navigation label:nth-child(3){
+    
+}             

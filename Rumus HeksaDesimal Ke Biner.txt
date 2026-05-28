@@ -1,0 +1,204 @@
+Rumus HeksaDesimal Ke Biner✈️ 
+Heksa		Biner		
+0---------------0000	Rumus 2^3 2^2 2^1 2^0
+1---------------0001	potong dari kiri ke kanan
+2---------------0010	penamaan sebaliknya (Menurut laptop)
+3---------------0011
+4---------------0100
+5---------------0101
+6---------------0110
+7---------------0111
+8---------------1000
+9---------------1001
+10/A------------1010
+11/B------------1011
+12/C------------1100
+13/D------------1101
+14/E------------1110
+15/F------------1111
+
+Contoh😎 :
+1.0|1010|1011|1011 = 0000|1010|1011|1011 = 0ABB  
+2.1|0101|0101|0101|0101|0111 = 155557
+3.0101|1101|0111|0101 = 5D75  
+
+Heksa Ke Biner :
+1.3FD = 001111111101
+2.12EF = 0001001011101111
+
+oktal ke decimal:
+1.78 = 
+
+2^0 = 1
+
+Konversi bilangan heksa ke decimal (Dari kiri ke kanan)
+1. 1BE = 16^2X1 + 16^1XB + 16^0XE = 256 + 176 + 14 = 446
+2. 341 = 16^2X3 + 16^1X4 + 16^0X1 = 768 + 64 + 1 = 833
+3. 2CA = 16^2X2 + 16^1XC + 16^0XA = 512 + 192 + 10 = 714
+
+konversi Desimal KE heksa
+1. 150 = 150 : 16 = 9 sisa
+
+
+
+
+Konversi bilangan heksa ke decimal
+1. 1B = 16^1X1 = 16
+	16^1XB = 11 = 27
+konversi Desimal KE heksa
+1. 120 = 120 : 16 = 7 sisa 8
+	 7 : 16 = 0 sisa 7 = 78
+konversi oktak ke heksa
+1.231 = 0|1001|1001 = 99
+
+
+13-5-2026
+
+Konversi Heksa ke oktal
+a.Melalui decimal = Heksa -Desimal -okltal
+b.melalui biner = Heksa - biner - oktal
+soal konversi heksa ke oktal
+a. 2AB 
+a. melalui decimal
+   heksa - decimal
+   2BA = 16^2X2 + 16^1XB + 16^0XB = 512 + 160 + 11 = 683 (Desimal)
+ke oktal
+683 : 8 = 85 sisa 3
+85 : 8 = 10 sisa 5
+10: 8 = 1 sisa 2
+1 : 8 = 0 sisa 1 = 1253
+
+b. melalui biner = 001010101011 = 001|010|101|011 = 1253
+
+Soal
+1.Desimal KE Biner,Oktal Dan Heksa
+A.Biner: 79 = 79 : 2 = 39 sisa 1			Oktal : 79 : 8 = 9 sisa 7 			Heksa : 79 : 16 = 4 sisa 15 (F)
+	     39 : 2 = 19 sisa 1 				9 : 8 = 1 sisa 1				4 : 16 = 0 sisa 4  = 4F
+	     19 : 2 = 9 sisa 1					1 : 8 = 0 sisa 1 = 117			
+	     9 : 2 = 4 sisa 1				
+	     4 : 2 = 2 sisa 0
+	     2 : 2 = 1 sisa 0
+	     1 : 2 = 0 sisa 1  = 1001111
+
+B.Biner: 100 = 100 : 2 = 50 sisa 0			Oktal : 100 : 8 = 12 sisa 4 			Heksa : 100 : 16 = 6 sisa 4
+	       50 : 2 = 25 sisa 0				12 : 8 = 1 sisa 4				6 : 16 = 0 sisa 6  = 64
+	       25 : 2 = 12 sisa 1				1 : 8 = 0 sisa 1 = 144			
+	       12 : 2 = 6 sisa 0				
+	       6 : 2 = 3 sisa 0
+	       3 : 2 = 1 sisa 1
+	       1 : 2 = 0 sisa 1  = 1100100
+
+C.Biner: 89 = 89 : 2 = 44 sisa 1			Oktal : 89 : 8 = 11 sisa 1 			Heksa : 89 : 16 = 5 sisa 9 
+	      44 : 2 = 22 sisa 0 				11 : 8 = 1 sisa 3				5 : 16 = 0 sisa 5  = 59
+	      22 : 2 = 11 sisa 0				1 : 8 = 0 sisa 1 = 131			
+	      11 : 2 = 5 sisa 1				
+	      5 : 2 = 2 sisa 1
+	      2 : 2 = 1 sisa 0  
+	      1 : 2 = 0 sisa 1  = 1011001
+
+
+2.Oktal KE Biner,Desimal Dan Heksa
+A.Biner: 67 = 110111					Desimal : 8^1X6 = 48				Heksa : 0011|0111 = 37
+	      							  8^0X7 = 7 = 55				
+	      										
+
+
+B.Biner: 77 = 111111		 			Desimal : 8^1X7 = 56 				Heksa : 0011|1111 = 3F
+	   							  8^0X7 = 7 = 63				
+
+
+C.Biner: 57 = 101111					Desimal : 8^1X5 = 40				Heksa : 0010|1111 = 2F
+	       			 				  8^0X7 = 7 = 47				
+
+
+
+
+	
+                             
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

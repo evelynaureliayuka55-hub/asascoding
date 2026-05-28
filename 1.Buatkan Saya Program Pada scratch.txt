@@ -1,0 +1,14 @@
+1.Buatkan Saya Program Pada scratch tentang pilihan Suhu jika suhu diatas 30 maka suhu nya dingin dan jika diatas 25 maka normal dan sebalik nya jika keduanya tidak terpenuhi maka suhu nya panas
+
+2.BUatkan Saya paket nasi special dimana paket nya adalah sebagai berikut
+A.Paket 1 nasi dan ayam goreng plus es teh manis
+B.paket 2 nasi dan pecel lele plus es teh manis
+C.paket 3 nasi dan ikan nila plus es teh manis
+
+
+jika pilih paket 1 maka input harganya dan diskon nya adalah 0.3 dikali input Harga nya dan sprite nya ubah kostum dan ucapkan paket 1 dan total Harga nya adalah Harga input di kurang diskon
+
+
+jika pilih paket 2 maka input harganya dan diskon nya adalah 0.5 dikali input Harga nya dan sprite nya ubah kostum dan ucapkan paket 2 dan total Harga nya adalah Harga input di kurang diskon
+
+jika pilih paket 3 maka input harganya dan diskon nya adalah 0.8 dikali input Harga nya dan sprite nya ubah kostum dan ucapkan paket 3 dan total Harga nya adalah Harga input di kurang diskon

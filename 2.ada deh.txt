@@ -1,0 +1,148 @@
+2.aplikasi tiket bioskop
+create (beli tiket)
+read (lihat data)
+update
+delete
+input pembayaran
+hitung kembalian
+validasi jika uang kurang
+
+variable yg d buat
+nama
+film
+jumlah
+Harga
+total
+bayar
+kembalian
+datatiket
+pilihan
+indeks
+
+list yg d buat
+list tiket
+
+delete all of list tiket
+forever
+ask " menu bioskop"
+beli tiket
+lihat data
+uppate
+hapus
+and wait
+
+set pilihan to answer
+create (beli tiket)
+if pilihan = 1 then
+input
+ask "nama"->set nama
+ask" judul film
+
+
+pembayaran
+ask "total bayar = (total). masukan uang:" set bayar
+validasi.
+IF bayar < Total then
+    say "Uang Kurang!"
+else
+    set kembalian to bayar - total 
+    say "Pembelian baerhasil!! kembalian" + kembalian
+Simpan ke 1 List (Digabung Jadi 1 Teks)
+set dataTiket to join(nama," | ")
+set dataTiket to join(dataTiket, film)
+set dataTiket to join(dataTiket, " | ")
+set dataTiket to join(dataTiket, jumlah)
+set dataTiket to join(dataTiket, " | Total: ")
+set dataTiket to join(dataTiket, total)
+
+add dataTiketto ListTiket
+
+📌 Isi list nanti contoh:
+
+Rommy | Avengers | 2 | Total: 70000
+📖 READ (LIHAT DATA)
+if pilihan = 2 then
+if length of ListTiket = 0 then
+say "Belum ada data"
+else
+repeat length of ListTiket
+say item (1) of ListTiket
+end
+UPDATE
+if pilihan = 3 then
+ask "Nomor data yang ingin diubah" - set index
+ask "Masukkan data baru" - set datatiket
+replace item index of ListTiket with datatiket
+say "Data berhasil diupdate"
+DELETE
+if pilihan = 4 then
+ask "Nomor data yang ingin dihapus" - set index
+delete item index of ListTiket
+say "Data berhasil dihapus"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+SCRIPT UTAMA
+when green flag clicked
+delete all of ListTiket
+Forever
+ask "*** MENU BIOSKOP ***
+Beli Tiket
+Lihat Data
+Update
+Hapus" and wait
+set pilihan to answer
+CREATE (BELI TIKET)
+if pilihan = 1 then
+Input
+ask "Nama:" -> set nama
+ask "Judul Film:" -> set film
+ask "Jumlah Tiket:" -> set jumlah
+Hitung Total
+set harga to 35000
+set total to jumlah * harga
+Pembayaran
+ask "Total bayar = (total). Masukkan uang:" -> set bayar
+
+
